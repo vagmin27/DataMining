@@ -1,0 +1,11 @@
+Items: A,B,C,D,E,F,G,H,I,J
+T1: A,B,C
+T2: A,C,D
+T3: A,E,F
+T4: B,D,F
+T5: A,G,H
+T6: B,C,I
+T7: A,D,E
+T8: B,F,G
+T9: A,H,I
+T10: C,D,E
